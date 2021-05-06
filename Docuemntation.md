@@ -1,1 +1,0 @@
-[Home](https://github.com/crocovert/networks/wiki/test.md)
